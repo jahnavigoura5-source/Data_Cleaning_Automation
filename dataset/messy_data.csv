@@ -1,0 +1,11 @@
+Name,Age,Gender,City,Salary
+John,25,Male,New York,50000
+Alice,30,Female,Chicago,60000
+Bob,,Male,Los Angeles,55000
+john,25,male,New York,50000
+Emma,28,FEMALE,,62000
+David,-5,Male,Houston,45000
+Alice,30,Female,Chicago,60000
+Sophia,35,Female, Miami ,70000
+Michael,40,MALE,Dallas,
+Chris,,male,Seattle,48000
